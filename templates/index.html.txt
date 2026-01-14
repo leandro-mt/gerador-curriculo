@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Currículo</title>
+</head>
+<body>
+
+<h2>Crie seu currículo</h2>
+
+<form method="post">
+    <input name="nome" placeholder="Nome completo" required><br><br>
+    <input name="telefone" placeholder="Telefone" required><br><br>
+
+    <textarea name="resumo" placeholder="Resumo profissional" rows="5"></textarea><br><br>
+
+    <button type="submit">Gerar PDF</button>
+</form>
+
+</body>
+</html>

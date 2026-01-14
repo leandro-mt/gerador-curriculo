@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Currículo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Gerador de Currículo</h1>
+
+    <form method="post" action="/gerar">
+        <label>Nome</label>
+        <input type="text" name="nome" required>
+
+        <label>Telefone</label>
+        <input type="text" name="telefone" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Resumo Profissional</label>
+        <textarea name="resumo" rows="4"></textarea>
+
+        <label>Experiência Profissional</label>
+        <textarea name="experiencia" rows="4"></textarea>
+
+        <label>Formação</label>
+        <textarea name="formacao" rows="3"></textarea>
+
+        <button type="submit">Gerar Currículo em PDF</button>
+    </form>
+</div>
+
+</body>
+</html>
