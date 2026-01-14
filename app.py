@@ -22,7 +22,7 @@ def gerar_pdf():
 
     # ===== CABEÇALHO =====
     pdf.set_text_color(37, 99, 235)  # Azul profissional
-    pdf.set_font("Arial", "B", 20)
+    pdf.set_font("Helvetica", "B", 20)
     pdf.cell(0, 10, nome, ln=True)
 
     pdf.set_draw_color(37, 99, 235)
@@ -32,7 +32,7 @@ def gerar_pdf():
     pdf.ln(8)
 
     pdf.set_text_color(0, 0, 0)
-    pdf.set_font("Arial", size=11)
+    pdf.set_font("Helvetica", size=11)
     pdf.cell(0, 8, f"📞 {telefone} | ✉ {email}", ln=True)
 
     pdf.ln(6)
@@ -40,11 +40,11 @@ def gerar_pdf():
     # ===== FUNÇÃO DE SEÇÃO =====
     def secao(titulo, texto):
         pdf.set_text_color(37, 99, 235)
-        pdf.set_font("Arial", "B", 14)
+        pdf.set_font("Helvetica", "B", 14)
         pdf.cell(0, 10, titulo, ln=True)
 
         pdf.set_text_color(0, 0, 0)
-        pdf.set_font("Arial", size=11)
+        pdf.set_font("Helvetica", size=11)
         pdf.multi_cell(0, 8, texto)
         pdf.ln(4)
 
