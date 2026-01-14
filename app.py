@@ -33,7 +33,7 @@ def gerar_pdf():
 
     pdf.set_text_color(0, 0, 0)
     pdf.set_font("Helvetica", size=11)
-    pdf.cell(0, 8, f"📞 {telefone} | ✉ {email}", ln=True)
+    pdf.cell(0, 8, f"Telefone: {telefone} | Email: {email}", ln=True)
 
     pdf.ln(6)
 
